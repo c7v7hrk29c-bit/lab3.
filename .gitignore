@@ -1,0 +1,10 @@
+/build/
+/a.out
+/houses
+/data.csv
+/sorted.csv
+/result.csv
+*.o
+*.d
+.DS_Store
+__pycache__/
